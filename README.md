@@ -1,12 +1,21 @@
-## Hello and welcome! My name is Dante
-I am an Aspiring IT support professional with hands-on experience troubleshooting Windows computers, home Wi-Fi networks, printers, user accounts, software, and basic hardware upgrades through coursework, certification study, home labs, and informal support for family or community members. Current WIP certificates include CompTIA A+ and Security+. Brings strong customer service, communication, documentation, and problem-solving skills from previous work in warehouse environments and Wedding photography including a 5 star customer satisfaction (30 reviews). Seeking an entry-level Help Desk, Service Desk, Desktop Support, or IT Technician position.
-### IT projects and related home labs
+# Dante Camacho
 
+**CompTIA A+ certified · IT support · Moreno Valley, California**
 
-- [Windows Server and AD installation](https://github.com/DanteCTech/Windows-Server-and-AD-installation)
+I troubleshoot Windows PCs, printers and home Wi-Fi for people in my community. In warehouse operations, I helped resolve login and connectivity problems, worked with Zebra label printers and documented issues that needed escalation.
 
- 
-### Certificates
+I’m looking for help desk, desktop support and warehouse IT opportunities in the Inland Empire.
 
+## Featured lab
 
-- [CompTIA A+ Certificate](https://www.credly.com/badges/0b7bef12-2806-4e3f-9575-269a27580b7a/public_url)
+[Windows Server 2022 and Active Directory in VirtualBox](https://github.com/DanteCTech/Windows-Server-and-AD-installation)
+
+I configured a server VM, set its network and DNS settings, installed Active Directory Domain Services and promoted it to a domain controller in a practice forest. The walkthrough includes screenshots and explains the difference between local and domain accounts.
+
+## How I approach support
+
+1. Find out who is affected and what work is blocked.
+2. Check the evidence and test one explanation at a time.
+3. Verify the result with the user or document what the next team needs.
+
+[Verify my CompTIA A+ credential](https://www.credly.com/badges/0b7bef12-2806-4e3f-9575-269a27580b7a/public_url) · [Connect on LinkedIn](https://www.linkedin.com/in/dantectech/)
