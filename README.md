@@ -8,7 +8,7 @@ I’m looking for help desk, desktop support and warehouse IT opportunities in t
 
 ## Featured lab
 
-[Windows Server 2022 and Active Directory in VirtualBox](https://github.com/DanteCTech/Windows-Server-and-AD-installation)
+[Windows Server 2025 and Active Directory in VirtualBox](https://github.com/DanteCTech/Windows-Server-and-AD-installation)
 
 I configured a server VM, set its network and DNS settings, installed Active Directory Domain Services and promoted it to a domain controller in a practice forest. The walkthrough includes screenshots and explains the difference between local and domain accounts.
 
